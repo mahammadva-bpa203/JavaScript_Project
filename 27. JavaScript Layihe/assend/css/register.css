@@ -1,0 +1,30 @@
+body{
+    height: 100vh;
+}
+
+#register_area {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.register{
+    width: 552px;
+    border-radius: 8px;
+    border:  1px solid gray;
+    padding: 45px;
+}
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.submit1{
+    background-color: #F75145;
+    width: 460px;
+    height: 52px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

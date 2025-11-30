@@ -1,0 +1,88 @@
+ .headust{
+    height: 48px;
+    background-color: #007878;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    color: white;
+}
+.header1{
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+
+}
+.clas1{
+    display: flex;
+    align-items: center;
+}
+.sorch{
+    display: flex;
+    align-items: center;
+    background-color: #dee0e3;
+    width: 504px;
+    justify-content: space-between;
+    height: 48px;
+     border-radius: 20px;
+     padding: 10px;
+}
+
+.head_sag{
+    display: flex;
+    align-items: center;
+}
+.sag_1{
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+.header_alt{
+    display: flex;
+
+}
+.gap-3{
+    padding: 10px 40px;
+}
+.featured{
+    border-bottom: 1px solid #212121E5;
+    width: 140px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main1{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+.main2{
+    padding: 50px;
+    width: 326px;
+    height: 340px;
+    border-radius: 8px;
+    border-bottom: 1px solid #D0D0D0;
+}
+.main3{
+    display: flex;
+    justify-content: space-between;
+}
+.foother{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px;
+}
+
+.p1{
+    padding: 30px 0;
+}
+.p2{
+    padding: 20px 0;
+}
+.foother{
+    display: flex;
+    justify-content: space-between;
+}
